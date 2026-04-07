@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+tasks.db
+.ipynb_checkpoints/
+*.wav
+*.mp3
+.venv/
+venv/
+node_modules/
+.DS_Store

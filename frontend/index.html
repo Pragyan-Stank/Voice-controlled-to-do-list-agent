@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoiceFlow - Minimal Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>VoiceFlow</h1>
+            <p>Task Management by Voice</p>
+        </header>
+
+        <section class="voice-section">
+            <div class="voice-controls">
+                <button id="record-btn" class="record-btn">
+                    <span id="record-icon">🎤</span>
+                    <span id="record-text">Hold to Speak</span>
+                </button>
+                <div id="transcription-live" class="transcription-display">
+                    <em>Transcribing will appear here...</em>
+                </div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h3>Active Tasks</h3>
+            <div class="task-table-container">
+                <table id="task-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>Status</th>
+                            <th>Timestamp</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="task-list">
+                        <!-- Tasks go here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="log-section">
+            <h3>Execution Logs</h3>
+            <div id="log-panel" class="log-panel">
+                <p class="log-entry system">Ready. Commands: "Add [Task]", "Mark Task [ID] done", "Delete Task [ID]"</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
